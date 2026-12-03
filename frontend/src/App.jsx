@@ -74,7 +74,7 @@ function Login({ onLogin, onDemo, sessionError, onRetrySession }) {
   return <main className="login-screen">
     <section className="login-visual">
       <div className="login-art">
-        <div className="brand" style={{ padding: 0 }}><span className="brand-icon"><Droplets /></span><span>มิเตอร์น้ำ</span></div>
+        <div className="brand" style={{ padding: 0 }}><span className="brand-icon"><Droplets /></span><span>ระบบจัดการมิเตอร์น้ำอาคารพักอาศัย</span></div>
         <h1>จัดการมิเตอร์น้ำ<br />ง่ายขึ้นในทุกเดือน</h1>
         <p>ส่งเลขมิเตอร์ ตรวจสอบสถานะ และจัดการข้อมูลอาคารได้ในที่เดียว</p>
         <div className="card" style={{ marginTop: 36, padding: 20, display: "flex", gap: 15, alignItems: "center", maxWidth: 350 }}>
@@ -85,7 +85,7 @@ function Login({ onLogin, onDemo, sessionError, onRetrySession }) {
     </section>
     <section className="login-form-area">
       <form className="login-card" onSubmit={submit}>
-        <div className="brand" style={{ padding: 0 }}><span className="brand-icon"><Droplets /></span><span>มิเตอร์น้ำ</span></div>
+        <div className="brand" style={{ padding: 0 }}><span className="brand-icon"><Droplets /></span><span>ระบบจัดการมิเตอร์น้ำอาคารพักอาศัย</span></div>
         <h2>ยินดีต้อนรับ</h2><p>เข้าสู่ระบบจัดการมิเตอร์น้ำอาคารพักอาศัย</p>
         {sessionError && <div className="notice error">{sessionError} <button type="button" className="button secondary small" onClick={onRetrySession}>ตรวจสอบอีกครั้ง</button></div>}
         <div className="form-group"><label className="label" htmlFor="username">ชื่อผู้ใช้</label><input id="username" className="input" autoComplete="username" value={username} onChange={(e) => setUsername(e.target.value)} placeholder="กรอกชื่อผู้ใช้" /></div>
@@ -241,7 +241,7 @@ function App() {
 
   return <div className="app-shell">
     <aside className="sidebar">
-      <div className="brand"><span className="brand-icon"><Droplets size={21} /></span><span>มิเตอร์น้ำ</span></div>
+      <div className="brand"><span className="brand-icon"><Droplets size={21} /></span><span>ระบบจัดการมิเตอร์น้ำอาคารพักอาศัย</span></div>
       <div className="nav-label">เมนูหลัก</div>
       <nav className="nav-list">{menus.map(({ id, label, icon: Icon }) =>
         <button key={id} className={`nav-item ${page === id ? "active" : ""}`} onClick={() => navigate(id)}><Icon size={18} /><span>{label}</span></button>)}</nav>
